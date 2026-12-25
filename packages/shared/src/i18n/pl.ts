@@ -2258,7 +2258,7 @@ export const pl = {
     title: "Bieżące konto",
     cloudService: "Usługa zarządzana",
     cloudBilling: "Plan i rozliczenia",
-    cloudUpgrade: "Ulepsz plan",
+    cloudUpgrade: "Wybierz plan",
     cloudTrial: "Okres próbny",
     cloudTierBadge: {
       trial: "Test",

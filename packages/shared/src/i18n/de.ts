@@ -2418,7 +2418,7 @@ export const de = {
     "title": "Aktuelles Konto",
     "cloudService": "Verwalteter Dienst",
     "cloudBilling": "Tarif & Abrechnung",
-    "cloudUpgrade": "Tarif upgraden",
+    "cloudUpgrade": "Tarif wählen",
     "cloudTrial": "Testphase",
     "cloudTierBadge": {
       "trial": "Test",

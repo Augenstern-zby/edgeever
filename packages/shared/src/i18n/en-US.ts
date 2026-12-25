@@ -2244,7 +2244,7 @@ export const enUS = {
     title: "Current account",
     cloudService: "Managed service",
     cloudBilling: "Plan & billing",
-    cloudUpgrade: "Upgrade plan",
+    cloudUpgrade: "Choose plan",
     cloudTrial: "Trial",
     cloudTierBadge: {
       trial: "Trial",
